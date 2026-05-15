@@ -1,0 +1,8 @@
+# Entornos virtuales
+env/
+
+# Archivos compilados de Python (la carpeta que te apareció arriba)
+__pycache__/
+
+# Base de datos local
+*.db
